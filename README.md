@@ -100,6 +100,10 @@ Models used: `gemini-flash-latest` at first, then `gemini-flash-lite-latest` (se
   them correctly. The overview and tone are less strictly checked than the points.
 - A quarter label may be wrong if the call mentions another quarter first.
 - Free LLM limits restrict how many filings are processed per cycle.
+- The grounding check trusts the source. The HDFC Bank transcript says quarterly PAT is
+  "Rs 19.5 billion", while news reports give Rs 19,510 crore (about Rs 195 billion).
+  The summary repeats the transcript's figure.
+- call_date is null for Sun Pharma because the date was not found by the parser.
 
 ## What I'd do with more time
 
