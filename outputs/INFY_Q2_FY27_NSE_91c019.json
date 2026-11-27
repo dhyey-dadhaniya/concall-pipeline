@@ -1,0 +1,197 @@
+{
+  "company": "Infosys Limited",
+  "scrip_code": "500209",
+  "nse_symbol": "INFY",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-23",
+  "filing_date": "2026-10-28",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_28102026173824_SE_filing_Earnings_call_transcript.pdf",
+  "tldr": [
+    "Revenue grew 1.5% YoY in constant currency with stable operating margins.",
+    "AI revenue surged by 29% sequentially, reaching 10.5% of total revenue.",
+    "Strong large deal momentum of $5.2 billion offset sector-specific weaknesses."
+  ],
+  "management_tone": "Positive, Management expressed confidence in their strong AI revenue growth, robust large deals, and disciplined approach to maintaining operating margins despite market challenges.",
+  "management_commentary": [
+    {
+      "point": "Revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms.",
+      "quote": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms."
+    },
+    {
+      "point": "AI revenue reached 10.5% of total revenue, growing 29% sequentially.",
+      "quote": "AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially. And last quarter, it was at 8.2%."
+    },
+    {
+      "point": "Operating margin remained stable at 21% for the quarter.",
+      "quote": "Operating margin was stable at 21%. Free cash flow was strong at $928 mn (Editor’s comment) for the quarter."
+    },
+    {
+      "point": "AI revenue experienced strong sequential growth and now represents 10.5% of total revenue.",
+      "quote": "Our AI revenue was standout at 10.5% of our total revenue, growing 29% sequentially. Last quarter, it was at 8.2%."
+    },
+    {
+      "point": "Large deal wins reached $5.2 billion for the quarter, including two mega deals.",
+      "quote": "Our large deals were another standout at $5.2 bn for the quarter. This includes two mega deals. One of these mega deals was for over $2 bn with a large international company for a period of seven years and it is net new."
+    },
+    {
+      "point": "Sequential growth in Retail was impacted by lower third-party revenues, macro uncertainty, soft consumer demand, and client ramp-downs.",
+      "quote": "Sequential growth in Retail segment was primarily impacted by lower third-party revenues. Additionally, subdued environment and macro uncertainty resulted in soft consumer demand, which has led to ramp-downs in some clients."
+    },
+    {
+      "point": "Communications segment faces a challenging demand environment as clients maintain tight control over discretionary spend.",
+      "quote": "Communications segment is witnessing a challenging demand environment with clients maintaining tight control over discretionary spend and prioritizing cost efficiency."
+    },
+    {
+      "point": "Hi-Tech segment suffered from lower third-party revenues and reduced spending by large clients due to budget cuts.",
+      "quote": "Hi-Tech segment was impacted by lower third-party revenues as well as reduced spend in a few large clients due to cost pressures emanating from budget cuts."
+    }
+  ],
+  "guidance": [
+    {
+      "point": "Revenue growth guidance is revised to 1% to 2% YoY in constant currency terms.",
+      "quote": "Based on our Q2 performance and revised outlook for rest of the year, our revenue growth guidance is 1% to 2% YoY.in constant currency terms."
+    },
+    {
+      "point": "Operating margin guidance remains at 20% to 22% for the year.",
+      "quote": "Our operating margin guidance remains at 20% to 22% for the year."
+    },
+    {
+      "point": "Mega deal signed in Q2 is estimated to contribute about 1% revenue growth outlook for next year.",
+      "quote": "we estimate something like a 1% revenue growth outlook from that one deal that we have signed in Q2."
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Financial Services, Energy Utilities, Manufacturing",
+      "notes": "Showed really good strength and discretionary growth.",
+      "quote": "I will spend a couple of minutes on the industries. I think what we see, and Jayesh will add more to that, we see really good strength on the Financial Services. We see good strength on Energy Utilities. We see good strength on the Manufacturing."
+    },
+    {
+      "segment": "Retail and Hi-Tech",
+      "notes": "Experienced weakness and client-specific slowdowns.",
+      "quote": "And we see some weakness on the Retail and we see some weakness on the Hi-Tech. But it is a mix of all of those that we have put together in how we see this."
+    },
+    {
+      "segment": "Financial Services",
+      "notes": "Saw robust large deal signings of more than $3.5 billion in Q2 and growth momentum across global and regional banks, cards and payments, capital markets, and Europe.",
+      "quote": "We had robust large deal signings in Financial Services of more than $3.5 bn in Q2 and saw growth momentum across global and regional banks, cards and payments, capital markets and Europe."
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Continues to face near-term pressures, lower revenue from a large client, and constrained discretionary spend due to geopolitical conflicts, inflation, and tariffs.",
+      "quote": "Manufacturing continues to face near-term pressures, including lower revenue from a large client. Middle East conflict, inflation and tariffs are constraining discretionary spend and extending decision cycles."
+    },
+    {
+      "segment": "Retail",
+      "notes": "Impacted by lower third-party revenues, macro uncertainty, and soft consumer demand leading to ramp-downs.",
+      "quote": "Sequential growth in Retail segment was primarily impacted by lower third-party revenues. Additionally, subdued environment and macro uncertainty resulted in soft consumer demand, which has led to ramp-downs in some clients."
+    },
+    {
+      "segment": "Communications",
+      "notes": "Facing a challenging demand environment with clients prioritizing cost efficiency and tight control over discretionary spend.",
+      "quote": "Communications segment is witnessing a challenging demand environment with clients maintaining tight control over discretionary spend and prioritizing cost efficiency."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Large deals",
+      "value": "$5.2 bn",
+      "context": "Total large deal value for the quarter, including two mega deals.",
+      "quote": "Large deals were another standout at $5.2 bn for the quarter. This includes two mega deals."
+    },
+    {
+      "metric": "AI revenue share",
+      "value": "10.5%",
+      "context": "Percentage of total revenue coming from AI in Q2.",
+      "quote": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms. AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially."
+    },
+    {
+      "metric": "Operating margin",
+      "value": "21%",
+      "context": "Operating margin achieved in the quarter.",
+      "quote": "Operating margin was stable at 21%. Free cash flow was strong at $928 mn (Editor’s comment) for the quarter."
+    },
+    {
+      "metric": "Free cash flow",
+      "value": "$928 mn",
+      "context": "Free cash flow generated for the quarter.",
+      "quote": "Operating margin was stable at 21%. Free cash flow was strong at $928 mn (Editor’s comment) for the quarter."
+    },
+    {
+      "metric": "Revenue",
+      "value": "$5,145 mn",
+      "context": "Q2 revenues increased by 1.2% sequentially and 1.5% YoY in constant currency terms.",
+      "quote": "Q2 revenues were $5,145 mn, an increase of 1.2% sequentially and 1.5% on YoY in constant currency terms."
+    },
+    {
+      "metric": "Operating Margin",
+      "value": "21%",
+      "context": "Q2 operating margins were stable, registering a decline of 0.1% sequentially.",
+      "quote": "Q2 operating margins were at 21%, decline of 0.1% sequentially."
+    },
+    {
+      "metric": "Free Cash Flow",
+      "value": "$928 mn",
+      "context": "Free cash flow was strong for the quarter, representing 113% of net profit.",
+      "quote": "Free cash flow generation was strong at $928 mn at 113% of net profit."
+    },
+    {
+      "metric": "AI revenue growth",
+      "value": "29% quarter-on-quarter",
+      "context": "Growth in AI-led solutions contributing to overall business expansion.",
+      "quote": "Hi, Rakesh, this is Salil. I think we feel with the two big movements of this quarter, first on the AI, which is looking very strong at 29% growth quarter on quarter."
+    },
+    {
+      "metric": "Net new deal wins",
+      "value": "$5.2 bn",
+      "context": "Total signed with 62% net new, bolstering confidence for upcoming quarters.",
+      "quote": "We have already signed $5.2 bn with 62% net new. So that gives us a stronger belief in the year that we see coming up."
+    },
+    {
+      "metric": "AI revenue percentage",
+      "value": "10%",
+      "context": "AI revenue share of total revenue, growing from previous periods.",
+      "quote": "And we also see some parts of our portfolio have already been exposed to it and others are getting exposed to it. There is a broader uptick, as AI revenues has also gone from 8% to 10%, there is just more awareness of this"
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Could you unpack what changed most in the growth guidance revision versus last quarter?",
+      "answer": "Pricing pressure due to higher competitive intensity, softer than expected volume growth in the quarter, and slower discretionary spend in sectors like Retail and Hi-Tech.",
+      "asked_by": "Bryan Bergin",
+      "quote": "Hi, Bryan, so if you look at the last couple of years, we have been getting a price increase or RPP increase as we call it. If you look at what we are seeing today is a pricing pressure on the back of competitive intensity, which has increased in the last couple of quarters."
+    }
+  ],
+  "risks": [
+    {
+      "point": "Competitive intensity and higher pricing pressure on productivity.",
+      "quote": "We have also seen pricing pressure on the back of competitive intensity and higher ask on productivity. So all that is baked in, in our revised guidance as we look forward."
+    },
+    {
+      "point": "Discretionary spending weakness in Retail and Hi-Tech sectors.",
+      "quote": "On top of that, as Salil said, some of the sectors, we see softness, Retail, Hi-Tech, where the discretionary is lower than what we are expecting."
+    },
+    {
+      "point": "Client spending remains cautious amidst geopolitical tensions, inflationary pressures, and shifting technology priorities.",
+      "quote": "Client spending remains cautious, reflecting geopolitical tensions, inflationary pressures and shifting technology priorities."
+    },
+    {
+      "point": "High competitive intensity is putting pressure on realization and pricing models.",
+      "quote": "Competitive intensity remains high, particularly around AI led productivity commitments. We are helping clients navigate uncertainty by driving initiatives across supply chain visibility, more efficient factories and better process."
+    },
+    {
+      "point": "Macroeconomic uncertainty, budget cuts, and supply chain disruptions causing client ramp-downs.",
+      "quote": "Additionally, subdued environment and macro uncertainty resulted in soft consumer demand, which has led to ramp-downs in some clients. Consumer tech and Logistics are most impacted on account of supply chain disruptions."
+    },
+    {
+      "point": "Pricing pressure and delivery model stress driven by AI-led productivity expectations.",
+      "quote": "AI led driven productivity expectations are putting pressures on pricing and delivery model. While cost take-outs and vendor consolidations remain the primary drivers, some opportunities are emerging in transformation"
+    }
+  ],
+  "grounding": {
+    "points_verified": 39,
+    "points_rejected": 5
+  },
+  "processed_at": "2026-11-27T05:06:19+00:00"
+}

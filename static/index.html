@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concall Summaries</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 860px; margin: auto; padding: 16px; background: #f5f6f8; color: #1c2230; }
+  article { background: #fff; border: 1px solid #dde1e8; border-radius: 10px; padding: 16px; margin: 14px 0; }
+  h2 { margin: 0 0 4px; font-size: 1.15rem; }
+  h3 { font-size: .95rem; margin: 14px 0 4px; }
+  .meta, #log { color: #626b7c; font-size: .85rem; }
+  #log { background: #fff; border-radius: 8px; padding: 8px 12px; height: 110px; overflow: auto; }
+  blockquote { margin: 2px 0 8px; color: #626b7c; font-size: .82rem; border-left: 3px solid #dde1e8; padding-left: 8px; }
+</style>
+</head>
+<body>
+<h1>Concall Summaries</h1>
+<p class="meta" id="status">Connecting...</p>
+<div id="log"></div>
+<main id="list"></main>
+<script>
+// textContent is used everywhere, so text from PDFs can never run as HTML
+function el(tag, text, cls) {
+  const e = document.createElement(tag);
+  if (text) e.textContent = text;
+  if (cls) e.className = cls;
+  return e;
+}
+const shown = new Set();
+
+function card(s) {
+  const id = s.source_url + s.processed_at;
+  if (shown.has(id)) return null;
+  shown.add(id);
+  const a = el("article");
+  a.append(el("h2", `${s.company} (${s.nse_symbol || s.scrip_code}) - ${s.quarter}`));
+  a.append(el("div", `${s.source} ${s.filing_date} | verified points: ${s.grounding.points_verified}, rejected: ${s.grounding.points_rejected}`, "meta"));
+  const tldr = el("ul");
+  for (const line of s.tldr) tldr.append(el("li", line));
+  a.append(tldr, el("p", "Tone: " + s.management_tone));
+  const more = el("details");
+  more.append(el("summary", "Show details"));
+  for (const [key, title] of [["management_commentary", "Management commentary"], ["guidance", "Guidance"], ["segment_performance", "Segment performance"], ["key_metrics", "Key numbers"], ["notable_qa", "Notable Q&A"], ["risks", "Risks"]]) {
+    more.append(el("h3", title));
+    const ul = el("ul");
+    for (const item of s[key]) {
+      const text = item.point
+        || (item.segment && `${item.segment}: ${item.notes}`)
+        || (item.metric && `${item.metric}: ${item.value} (${item.context})`)
+        || `Q${item.asked_by ? " (" + item.asked_by + ")" : ""}: ${item.question} A: ${item.answer}`;
+      const li = el("li", text);
+      li.append(el("blockquote", item.quote));
+      ul.append(li);
+    }
+    more.append(s[key].length ? ul : el("p", "Not discussed", "meta"));
+  }
+  if (s.source_url.startsWith("https://")) {
+    const link = el("a", "Source PDF");
+    link.href = s.source_url; link.target = "_blank";
+    more.append(link);
+  }
+  a.append(more);
+  return a;
+}
+
+function add(s) {
+  const c = card(s);
+  if (c) document.getElementById("list").prepend(c);
+}
+
+async function loadAll() {
+  const data = await (await fetch("/api/summaries")).json();
+  data.reverse().forEach(add);
+}
+
+function connect() {
+  const ws = new WebSocket(`ws://${location.host}/ws`);
+  ws.onopen = () => { document.getElementById("status").textContent = "Live: new summaries appear automatically"; loadAll(); };
+  ws.onmessage = (m) => {
+    const e = JSON.parse(m.data);
+    if (e.type === "summary") add(e.summary);
+    else {
+      const box = document.getElementById("log");
+      box.prepend(el("div", e.message));
+      while (box.children.length > 100) box.lastChild.remove();
+    }
+  };
+  ws.onclose = () => { document.getElementById("status").textContent = "Disconnected, retrying..."; setTimeout(connect, 3000); };
+}
+connect();
+</script>
+</body>
+</html>

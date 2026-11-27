@@ -1,0 +1,6 @@
+.env
+__pycache__/
+data/
+replay/*.pdf
+.venv/
+SAMJHO.md
